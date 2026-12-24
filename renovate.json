@@ -1,7 +1,10 @@
 {
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
     "extends": ["config:recommended"],
+    "automerge": false,
+    "automergeType": "pr",
     "platformAutomerge": false,
+    "ignoreTests": false,
     "packageRules": [
         {
             "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
